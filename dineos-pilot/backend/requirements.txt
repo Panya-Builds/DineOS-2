@@ -1,0 +1,7 @@
+Django>=5.2,<6
+djangorestframework
+djangorestframework-simplejwt
+dj-database-url
+psycopg[binary]
+segno
+gunicorn
